@@ -1,0 +1,207 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Ahmad Zidni",
+      "email": "zidni@example.com",
+      "password": "password123",
+      "balance": 410000,
+      "avatar": "https://ui-avatars.com/api/?name=Ahmad+Zidni&background=6366f1&color=fff&size=128"
+    }
+  ],
+  "payment_methods": [
+    {
+      "id": "pm1",
+      "name": "Z-Wallet",
+      "type": "Wallet",
+      "isBalance": true,
+      "icon": "wallet"
+    },
+    {
+      "id": "pm2",
+      "name": "BCA Virtual Account",
+      "type": "VA",
+      "isBalance": false,
+      "icon": "bank"
+    },
+    {
+      "id": "pm3",
+      "name": "Mandiri Virtual Account",
+      "type": "VA",
+      "isBalance": false,
+      "icon": "bank"
+    }
+  ],
+  "packages": [
+    {
+      "id": "p1",
+      "provider": "Telkomsel",
+      "name": "Internet OMG!",
+      "quota": 15,
+      "price": 45000,
+      "category": "Popular",
+      "validity": 30,
+      "description": "Akses YouTube & Sosmed tanpa batas selama 30 hari."
+    },
+    {
+      "id": "p2",
+      "provider": "XL",
+      "name": "Xtra Combo Plus",
+      "quota": 30,
+      "price": 89000,
+      "category": "Best Value",
+      "validity": 30,
+      "description": "Kuota utama besar di jaringan 4G/5G."
+    },
+    {
+      "id": "p3",
+      "provider": "Telkomsel",
+      "name": "Combo Sakti",
+      "quota": 20,
+      "price": 60000,
+      "category": "Popular",
+      "validity": 30,
+      "description": "Kuota utama + kuota aplikasi streaming pilihan."
+    },
+    {
+      "id": "p4",
+      "provider": "Indosat",
+      "name": "Freedom Internet",
+      "quota": 50,
+      "price": 120000,
+      "category": "Best Value",
+      "validity": 30,
+      "description": "Kuota jumbo 50GB untuk streaming dan kerja dari mana saja."
+    },
+    {
+      "id": "p5",
+      "provider": "Smartfren",
+      "name": "Unlimited Games",
+      "quota": 25,
+      "price": 75000,
+      "category": "Promo",
+      "validity": 30,
+      "description": "Khusus gaming online tanpa throttle, ping rendah 5G."
+    },
+    {
+      "id": "p6",
+      "provider": "XL",
+      "name": "Xtra On 12GB",
+      "quota": 12,
+      "price": 35000,
+      "category": "Promo",
+      "validity": 14,
+      "description": "Hemat 14 hari dengan kuota harian yang fleksibel."
+    },
+    {
+      "id": "p7",
+      "provider": "Telkomsel",
+      "name": "PeDe 5G",
+      "quota": 100,
+      "price": 200000,
+      "category": "Best Value",
+      "validity": 30,
+      "description": "Nikmati kecepatan 5G penuh dengan kuota 100GB selama sebulan."
+    },
+    {
+      "id": "p8",
+      "provider": "Indosat",
+      "name": "Freedom Mini",
+      "quota": 5,
+      "price": 15000,
+      "category": "Popular",
+      "validity": 7,
+      "description": "Paket hemat 7 hari cocok untuk kebutuhan sehari-hari."
+    },
+    {
+      "id": "p9",
+      "provider": "Smartfren",
+      "name": "Super 4G",
+      "quota": 18,
+      "price": 55000,
+      "category": "Popular",
+      "validity": 30,
+      "description": "Kuota 4G stabil untuk WFH dan video call harian."
+    },
+    {
+      "id": "p10",
+      "provider": "Telkomsel",
+      "name": "Halo Fit 3GB",
+      "quota": 3,
+      "price": 12000,
+      "category": "Promo",
+      "validity": 3,
+      "description": "Paket kilat 3 hari cocok saat kehabisan kuota mendesak."
+    },
+    {
+      "id": "p11",
+      "provider": "XL",
+      "name": "Prioritas 5G 80GB",
+      "quota": 80,
+      "price": 175000,
+      "category": "Best Value",
+      "validity": 30,
+      "description": "Prioritas jaringan 5G XL tercepat dengan kuota besar."
+    },
+    {
+      "id": "p12",
+      "provider": "Indosat",
+      "name": "Freedom Combo X",
+      "quota": 40,
+      "price": 99000,
+      "category": "Promo",
+      "validity": 30,
+      "description": "Kuota 40GB + bonus kuota malam 10GB setiap malam."
+    }
+  ],
+  "transactions": [
+    {
+      "userId": 1,
+      "packageId": "p2",
+      "packageName": "Xtra Combo Plus",
+      "provider": "XL",
+      "price": 89000,
+      "paymentMethod": "BCA Virtual Account",
+      "paymentMethodId": "pm2",
+      "status": "success",
+      "createdAt": "2026-04-18T01:03:03.500Z",
+      "id": 1
+    },
+    {
+      "userId": 1,
+      "packageId": "p1",
+      "packageName": "Internet OMG!",
+      "provider": "Telkomsel",
+      "price": 45000,
+      "paymentMethod": "Z-Wallet",
+      "paymentMethodId": "pm1",
+      "status": "success",
+      "createdAt": "2026-04-18T01:03:20.917Z",
+      "id": 2
+    },
+    {
+      "userId": 1,
+      "packageId": "p1",
+      "packageName": "Internet OMG!",
+      "provider": "Telkomsel",
+      "price": 45000,
+      "paymentMethod": "Z-Wallet",
+      "paymentMethodId": "pm1",
+      "status": "success",
+      "createdAt": "2026-04-18T01:03:29.933Z",
+      "id": 3
+    },
+    {
+      "userId": 1,
+      "packageId": "p11",
+      "packageName": "Prioritas 5G 80GB",
+      "provider": "XL",
+      "price": 175000,
+      "paymentMethod": "BCA Virtual Account",
+      "paymentMethodId": "pm2",
+      "status": "success",
+      "createdAt": "2026-04-18T08:28:33.027Z",
+      "id": 4
+    }
+  ]
+}
